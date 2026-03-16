@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prestige Auto Spa TX | Luxury Mobile Detailing</title>
+<style>
+    :root {
+        --bg: #000;
+        --card: #111;
+        --border: #333;
+        --gold: #d4af37;
+        --text: #fff;
+        --muted: #aaa;
+    }
+    * { box-sizing: border-box; scroll-behavior: smooth; }
+    body {
+        margin: 0;
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+    }
+    header {
+        padding: 20px 30px;
+        border-bottom: 1px solid #222;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: rgba(0,0,0,0.95);
+        backdrop-filter: blur(10px);
+    }
+    .logo-wrap { display: flex; align-items: center; gap: 12px; }
+    .logo-circle {
+        width: 45px; height: 45px; border-radius: 50%; border: 2px solid var(--gold);
+        display: flex; align-items: center; justify-content: center;
+        font-weight: bold; color: var(--gold); font-size: 20px;
+    }
+    .brand-text { display: flex; flex-direction: column; }
+    .brand-text span:first-child { font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+    .brand-text span:last-child { font-size: 11px; color: var(--gold); letter-spacing: 1px; }
+    nav a { color: var(--text); text-decoration: none; margin-left: 20px; font-size: 13px; text-transform: uppercase; }
+    
+    .hero { text-align: center; padding: 100px 20px 80px; border-bottom: 1px solid var(--border); }
+    .hero h1 { color: var(--gold); font-size: clamp(28px, 5vw, 42px); text-transform: uppercase; }
+    
+    .btn {
+        display: inline-block; padding: 15px 35px; background: var(--gold); color: #000;
+        text-decoration: none; font-weight: bold; border-radius: 4px; margin: 10px 8px;
+        font-size: 14px; text-transform: uppercase; border: none; cursor: pointer;
+    }
+
+    section { padding: 80px 20px; max-width: 1100px; margin: auto; border-bottom: 1px solid var(--border); }
+    h2 { color: var(--gold); text-align: center; text-transform: uppercase; margin-bottom: 30px; }
+
+    /* Form Styling */
+    form {
+        max-width: 600px; margin: 0 auto; background: var(--card);
+        padding: 40px; border-radius: 12px; border: 1px solid var(--border);
+    }
+    .form-group { margin-bottom: 20px; }
+    label { display: block; margin-bottom: 8px; font-size: 14px; color: var(--gold); }
+    input, select, textarea {
+        width: 100%; padding: 12px; background: #000; border: 1px solid var(--border);
+        color: #fff; border-radius: 4px;
+    }
+
+    /* Floating Button */
+    .fab {
+        position: fixed; right: 25px; bottom: 25px; background: var(--gold);
+        color: #000; padding: 15px 25px; border-radius: 50px; text-decoration: none;
+        font-weight: bold; box-shadow: 0 5px 15px rgba(0,0,0,0.5); z-index: 1000;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo-wrap">
+        <div class="logo-circle">P</div>
+        <div class="brand-text">
+            <span>Prestige Auto Spa TX</span>
+            <span>Luxury Mobile Detailing</span>
+        </div>
+    </div>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#booking">Booking</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Elite Car Care, Delivered.</h1>
+    <p>Premium mobile detailing exclusively serving Huntsville, Texas.</p>
+    <a href="#booking" class="btn">Book Now</a>
+</section>
+
+<section id="booking">
+    <h2>Reserve Your Appointment</h2>
+    
+    <form action="https://formspree.io/f/xjgaakvv" method="POST">
+        
+        <input type="text" name="_gotcha" style="display:none">
+        
+        <input type="hidden" name="_next" value="https://yourdomain.com/thanks.html">
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" name="name" required>
+        </div>
+        
+        <div class="form-group">
+            <label>Vehicle (Year, Make, Model)</label>
+            <input type="text" name="vehicle" required>
+        </div>
+
+        <div class="form-group">
+            <label>Service Tier</label>
+            <select name="service">
+                <option>Baseline Shield ($85+)</option>
+                <option>Ceramic Shield ($210+)</option>
+                <option>Ultimate Lustre ($460+)</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Huntsville Service Address & Details</label>
+            <textarea name="message" rows="4" placeholder="Enter your address and any specific requests..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn" style="width: 100%;">Submit Booking Request</button>
+    </form>
+</section>
+
+<a href="mailto:prestigespatx@gmail.com" class="fab">✉ Email Us</a>
+
+<footer>
+    <p style="text-align: center; padding: 40px; color: var(--muted);">© 2026 Prestige Auto Spa TX — Huntsville, TX</p>
+</footer>
+
+</body>
+</html>
